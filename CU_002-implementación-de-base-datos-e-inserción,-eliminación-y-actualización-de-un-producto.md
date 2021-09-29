@@ -5,7 +5,8 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | Registrar un producto |
-| Descripción | Debe poder registrar nuevos productos al inventario pidiendo los siguientes datos: código del producto, nombre del producto, fecha de vencimiento del producto, la fecha de registro y valor de cada producto y la cantidad comprada; Luego de registrar los datos pulsar el botón Insertar.  |
+| Descripción | Debe poder registrar nuevos productos al inventario pidiendo los siguientes datos: código del producto, nombre del producto, fecha de vencimiento del producto, la fecha de registro y valor de cada producto y la cantidad comprada; Luego de registrar los datos pulsar el botón Insertar.
+Debe poder actualizar un producto del inventario a través del código del producto solicitando los nuevos datos que son los siguientes: nombre del producto, fecha de vencimiento del producto, la fecha de registro y valor de cada producto y la cantidad comprada; luego de haber registrado los nuevos datos se actualizará pulsando un botón |
 | Datos entrada| Código del producto, nombre del producto, fecha de vencimiento del producto, la fecha de registro y valor de cada producto y la cantidad comprada |
 | Datos salida| N/A |
 | Actor | Usuario |
@@ -28,11 +29,33 @@
 | |  8. el sistema limpia los campos de registro|
 | |  9. Mensaje en pantalla " Se limpiaron los campos correctamente "|
 
+| Actor | Sistema|
+| -----| ---- |
+| 1. Llena los campos de registro |  |
+| 2. Hace "Click" en el botón actualizar | |
+| | 3. Validar que los datos no están vacíos  |
+| | 4. Validar que los datos correspondan al tipo de dato solicitado |
+| | 5. Conectar con la tabla y la base de datos  |
+| | 6. Registrar los datos en la tabla de la base de datos   |
+
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | 3.Algún campo está vacío  | |
+|  |  3.1. No guarda los datos registrados |
+|  |  3.2. Mensaje en pantalla "algún campo está vacío |
+|  |  3.2. Volver a la ventana principal|
+| 4. Se digita una letra en un campo numérico   | |
+|  | 4.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
+|  | 4.2. Volver a la ventana principal |
+| 5. No se conecta a la base de datos | |
+|  | 5.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
+|  | 5.2 Volver a la ventana principal |
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Todos los campos están vacíos  | |
 |  |  3.1. No guarda los datos registrados |
 |  |  3.2. Mensaje en pantalla "algún campo está vacío |
 |  |  3.2. Volver a la ventana principal|
