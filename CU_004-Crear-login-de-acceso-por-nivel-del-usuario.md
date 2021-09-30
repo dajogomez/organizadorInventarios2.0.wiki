@@ -6,7 +6,7 @@
 | Autor | Juan Esteban Gómez  |
 | Nombre | Crear login de acceso por nivel del usuario  |
 | Descripción | Crear un sistema de autentificación para usuarios el cual posea 3 niveles, el nivel 1 podrá hacer reportes, visualizar, ingresar, actualizar y eliminar productos del inventario, además podrá añadir, modificar y borrar usuarios de cualquier nivel, los usuarios de nivel 2 solo podrán hacer reportes, visualizar, ingresar, actualizar y eliminar productos del inventario y por ultimo los usuarios de nivel 3 solo podrán visualizar y hacer un reporte de los productos dentro del inventario, A su vez se deberá crear un menú principal con dos campos de texto en donde los usuarios puedan digitar su nombre de usuario y contraseña, también es necesario un botón para que los usuarios puedan enviar la información suministrada.|
-| Datos entrada| nombre de usuario, contraseña |
+| Datos entrada| nombre de usuario, contraseña, nivel de usuario |
 | Datos salida|  |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_005|
