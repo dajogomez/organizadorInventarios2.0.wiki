@@ -9,7 +9,7 @@
 | Datos entrada| Código del producto, nombre del producto, fecha de vencimiento del producto, la fecha de registro y valor de cada producto y la cantidad comprada |
 | Datos salida| N/A |
 | Actor | Usuario |
-| Requerimiento  base  | RQ_002|
+| Requerimiento  base  | RQ_001, RQ_002, RQ_003|
 | Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
 | Postcondiciones | N/A |
 | Mockup| ![mockupRegistro](https://user-images.githubusercontent.com/72029740/118027808-f7f42080-b327-11eb-99c5-55c7e04bf011.PNG) |
