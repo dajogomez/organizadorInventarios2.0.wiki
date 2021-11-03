@@ -12,9 +12,7 @@
 | Requerimiento  base  | RQ_004|
 | Precondiciones  | Registro en la base de datos de un usuario de nivel 1  |
 | Postcondiciones |  |
-| Mockup| 
-![image](https://user-images.githubusercontent.com/72029740/140018639-4e1d3b14-079a-4918-b289-4890ef17bd1d.png)
- |
+| Mockup| ![image](https://user-images.githubusercontent.com/72029740/140018639-4e1d3b14-079a-4918-b289-4890ef17bd1d.png) |
 
 ## Flujo
 
