@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre |  implementación de base datos e inserción, eliminación y actualización de un producto |
+| Nombre | implementación del CRUD del producto |
 | Descripción | Implementar la función de insertar un producto, para ello se debe de crear dos campos de texto para que el usuario pueda digitar el código del producto y el nombre del producto, posteriormente crear un botón con el que se almacenaran la información de los campos de texto en una base de datos, seguidamente se debe de crear una tabla para mostrar la información almacenada en la base de datos al usuario con los siguientes campos: código del producto y nombre del producto, se deben de crear dos botones: uno será el que ejecute la sentencia para actualizar el producto y otro para eliminar el producto, para realizar cualquiera de estas acciones es necesario seleccionar el producto en la tabla creada con anterioridad. |
 | Datos entrada| código del producto y nombre del producto |
 | Datos salida| N/A |
