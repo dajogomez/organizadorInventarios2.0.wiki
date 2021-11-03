@@ -2,13 +2,13 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre | Visualización del stock del inventario |
-| Descripción | Mostrar la información del inventario con el siguiente formato: código del producto, nombre del producto, fecha de vencimiento del producto, la fecha de registro en el inventario , valor de cada producto , la cantidad comprada y la cantidad disponible|
-| Datos entrada| Código del producto , nombre del producto, fecha de vencimiento del producto,  la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
+| Nombre | Registro de entradas y salidas |
+| Descripción | Realizar el registro de las entradas y salidas del kardex |
+| Datos entrada| el código del producto que se quiere realizar la entrada y la salida , la cantidad a ingresar o salir y el valor por unidad para la entrada |
 | Datos salida| N/A |
 | Actor | Usuario  |
-| Requerimiento  base  | RQ_001|
-| Precondiciones  | Tener la base de datos y la tabla para poder mostrar la información del inventario |
+| Requerimiento  base  | RQ_002|
+| Precondiciones  | tener producto de la operación registrado en la base de datos |
 | Postcondiciones | N/A |
 | Mockup| Muestra de la tabla ![tabla bases de datos](https://user-images.githubusercontent.com/72029740/118024675-97afaf80-b324-11eb-839b-9d9fc77cce35.PNG) |
 
