@@ -10,7 +10,8 @@
 | Requerimiento  base  | RQ_002|
 | Precondiciones  | tener producto de la operación registrado en la base de datos |
 | Postcondiciones | N/A |
-| Mockup| Muestra de la tabla ![tabla bases de datos](https://user-images.githubusercontent.com/72029740/118024675-97afaf80-b324-11eb-839b-9d9fc77cce35.PNG) |
+| Mockup| ![image](https://user-images.githubusercontent.com/72029740/140009611-c800f72b-a6f6-4a30-98ab-056a4b27c13a.png) 
+ |
 
 ## Flujo
 
