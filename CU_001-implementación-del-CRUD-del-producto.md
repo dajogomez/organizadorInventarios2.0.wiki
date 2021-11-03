@@ -4,12 +4,12 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre |  implementación de base datos e inserción, eliminación , actualización de un producto y control de entradas y salidas |
+| Nombre | implementación del CRUD del producto |
 | Descripción | Debe poder registrar nuevos productos al inventario pidiendo los siguientes datos: código del producto, nombre del producto, valor del producto, Cantidad de entradas, cantidad de salidas, cantidad de devoluciones de entrada, cantidad de devoluciones de salida y cantidad disponible; Luego de registrar los datos pulsar el botón Insertar, además Debe poder actualizar un producto del inventario a través del código del producto solicitando los nuevos datos que son los siguientes: nombre del producto y valor de cada producto ; luego de haber registrado los nuevos datos se actualizará pulsando un botón y por ultimo debe poder eliminar un producto a través de su código de referencia.|
 | Datos entrada| código del producto, nombre del producto, valor del producto, Cantidad de entradas, cantidad de salidas, cantidad de devoluciones de entrada, cantidad de devoluciones de salida y cantidad disponible. |
 | Datos salida| N/A |
 | Actor | Usuario |
-| Requerimiento  base  | RQ_001, RQ_002, RQ_003|
+| Requerimiento  base  | RQ_001|
 | Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
 | Postcondiciones | N/A |
 | Mockup| ![mockupRegistro](https://user-images.githubusercontent.com/72029740/118027808-f7f42080-b327-11eb-99c5-55c7e04bf011.PNG) |
