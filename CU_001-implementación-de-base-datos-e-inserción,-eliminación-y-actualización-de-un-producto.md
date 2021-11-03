@@ -18,11 +18,11 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Llena los campos de registro |  |
-| 2. Hace "Click" en el botón registrar | |
-| | 3. Validar que los datos no están vacíos  |
+| 1. Llena los campos de texto requeridos |  |
+| 2. Hace "Click" en el botón AÑADIR| |
+| | 3. Validar que los campos no esten vacíos  |
 | | 4. Validar que los datos correspondan al tipo de dato solicitado |
-| | 5. Conectar con la tabla y la base de datos  |
+| | 5. Conectar con  la base de datos  |
 | | 6. Registrar los datos en la tabla de la base de datos   |
 | 7. Hace "Click" en el botón Limpiar|  |
 | |  8. el sistema limpia los campos de registro|
