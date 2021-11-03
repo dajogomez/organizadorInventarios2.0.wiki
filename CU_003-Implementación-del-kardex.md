@@ -26,16 +26,6 @@
 | | 6. Registrar los datos en la tabla de la base de datos   |
 | | 7. Mostrar la información de la base de datos en la tabla de la ventana   |
 
-| Actor | Sistema|
-| -----| ---- |
-| 1. hace "Click" en uno de los productos de la tabla para poder seleccionarlo |  |
-| 2. Llena los campos de registro |  |
-| 4. Hace "Click" en el botón "ACTUALIZAR" | |
-| | 5. Validar que los campos no estén vacíos  |
-| | 6. Validar que los datos correspondan al tipo de dato solicitado |
-| | 7. Conectar con  la base de datos |
-| | 8. Actualizar los datos en la tabla de la base de datos   |
-| | 9. Mostrar la información de la base de datos en la tabla de la ventana   |
 
 
 | Actor | Sistema|
@@ -48,8 +38,8 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita el codigo del producto a buscar |  |
-| 4. Hace "Click" en el botón "BUSCAR" | |
+| 1. Digita el código del producto a buscar |  |
+| 4. Hace "Click" en el botón "CONSULTA INDIVIDUAL" | |
 | | 5. Validar que los campos no estén vacíos  |
 | | 6. Validar que los datos correspondan al tipo de dato solicitado |
 | | 7. Conectar con  la base de datos |
@@ -58,9 +48,10 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| | 1. Conectar con la base de datos |
-| | 2. buscar los datos que coincidan con la palabra clave|
-| | 3. Mostrar la información de la base de datos en la tabla de la ventana |
+| 1. Hace "Click" en el botón "BUSCAR" | |
+| | 2. Conectar con la base de datos |
+| | 3. buscar los datos que coincidan con la palabra clave|
+| | 4. Mostrar la información de la base de datos en la tabla de la ventana |
 
 ## Excepciones
 
