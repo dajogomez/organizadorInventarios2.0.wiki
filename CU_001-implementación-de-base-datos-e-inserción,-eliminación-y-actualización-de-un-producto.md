@@ -58,13 +58,9 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita el nombre del producto a buscar |  |
-| 4. Hace "Click" en el botón "CONSULTA GENERAL" | |
-| | 5. Validar que los campos no estén vacíos  |
-| | 6. Validar que los datos correspondan al tipo de dato solicitado |
-| | 7. Conectar con  la base de datos |
-| | 8. buscar los datos que coincidan con la palabra clave|
-| | 9. MMostrar los datos en la tabla |
+| | 1. Conectar con la base de datos |
+| | 2. buscar los datos que coincidan con la palabra clave|
+| | 3. Mostrar la información de la base de datos en la tabla de la ventana |
 
 ## Excepciones
 
