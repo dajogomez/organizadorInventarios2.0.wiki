@@ -5,14 +5,14 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | Crear login de acceso por nivel del usuario  |
-| Descripción | Crear un sistema de autentificación para usuarios el cual posea 3 niveles, el nivel 1 podrá hacer reportes, visualizar, ingresar, actualizar y eliminar productos del inventario, además podrá añadir, modificar y borrar usuarios de cualquier nivel, los usuarios de nivel 2 solo podrán hacer reportes, visualizar, ingresar, actualizar y eliminar productos del inventario y por ultimo los usuarios de nivel 3 solo podrán visualizar y hacer un reporte de los productos dentro del inventario, A su vez se deberá crear un menú principal con dos campos de texto en donde los usuarios puedan digitar su nombre de usuario y contraseña, también es necesario un botón para que los usuarios puedan enviar la información suministrada.|
+| Descripción | Desarrollar un login  que se maneje con una jerarquía de 3 niveles: el usuario del nivel 1 tendrá todos los permisos de la aplicación, es decir podrá hacer la gestión de productos (ingresar, consultar, eliminar y actualizar), realizar el registro de entradas y salidas del Kardex y también realizar la gestión de este mismo, además podrá realizar la gestión de usuarios (ingresar, consultar, eliminar y actualizar), el usuario de nivel 2 solo podrá hacer la gestión de productos y realizar el registro de entradas y salidas del del Kardex y también realizar la gestión de este mismo por ultimo, el usuario de nivel 3 solo podrá visualizar los productos y registros del Kardex|
 | Datos entrada| nombre de usuario, contraseña, nivel de usuario |
 | Datos salida|  |
 | Actor | Usuario |
-| Requerimiento  base  | RQ_005|
-| Precondiciones  | Base de datos de usuarios |
-| Postcondiciones | CU_001, CU_002, CU_003 |
-| Mockup| ![image](https://user-images.githubusercontent.com/79286658/135362732-b996dd82-e412-42ce-93ea-603909c03bbe.png) |
+| Requerimiento  base  | RQ_004|
+| Precondiciones  | Registro en la base de datos de un usuario de cualquier nivel |
+| Postcondiciones |  |
+| Mockup| ![image](https://user-images.githubusercontent.com/72029740/140015562-f7b25a39-8c95-4cf3-ac92-88ed44f637df.png) |
 
 ## Flujo
 
