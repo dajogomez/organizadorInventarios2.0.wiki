@@ -4,15 +4,15 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre | generar un reporte |
-| Descripción | Debe generar un reporte donde se muestren los productos del inventario con el siguiente formato: código del producto / nombre del producto / cantidad disponible / cantidad de ventas / valor ventas totales del producto |
-| Datos entrada| Código del producto, nombre del producto, cantidad disponible, la cantidad comprada, valor de cada producto. |
+| Nombre | Implementación del kardex |
+| Descripción | Se realiza la implementación del kardex en donde se muestra: el código del registro , fecha, nombre del producto, detalle, cantidad de entrada, valor de la entrada, cantidad de salida, valor de salida, cantidad total, valor por unidad , valor del inventario, hacer una consulta por el codigo del producto por código, consulta general de un registro y eliminar un registro   |
+| Datos entrada| Código del producto |
 | Datos salida| archivo txt |
 | Actor | Usuario |
-| Requerimiento  base  | RQ_002|
-| Precondiciones  | Tener la base de datos y la tabla para poder realizar el informe |
+| Requerimiento  base  | RQ_003|
+| Precondiciones  | Tener un producto registrado en la base de datos y por lo menos un registro de entrada |
 | Postcondiciones | N/A |
-| Mockup| ![Reporte](https://user-images.githubusercontent.com/72029740/116322340-7de96680-a781-11eb-9f77-be225d74832e.PNG) ![txt](https://user-images.githubusercontent.com/72029740/116322454-bc7f2100-a781-11eb-860b-2eacec0b43eb.PNG) |
+| Mockup| ![image](https://user-images.githubusercontent.com/72029740/140015108-27d0e688-4109-4d4d-b98d-8351fb3afdbb.png)|
 
 ## Flujo
 
