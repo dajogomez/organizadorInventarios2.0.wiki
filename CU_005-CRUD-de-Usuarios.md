@@ -18,23 +18,64 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita el nombre de usuario |  |
-| 2. Digita la contraseña|  |
-| 3. Presiona el botón para enviar la información| |
-| | 4. Se conecta con la base de datos|
-| | 5. Valida la información suministrada con la base de datos|
-| | 6. Toma el dato "nivel de usuario" de la base de datos|
-| | 7. Redirige al usuario a la ventana del inventario con sus respectivos permisos|
+| 1. Llena los campos de texto requeridos |  |
+| 2. Hace "Click" en el botón AÑADIR| |
+| | 3. Validar que los campos no estén vacíos  |
+| | 4. Validar que los datos correspondan al tipo de dato solicitado |
+| | 5. Conectar con  la base de datos  |
+| | 6. Registrar los datos en la tabla de la base de datos   |
+| | 7. Mostrar la información de la base de datos en la tabla de la ventana   |
 
+| Actor | Sistema|
+| -----| ---- |
+| 1. hace "Click" en uno de los productos de la tabla para poder seleccionarlo |  |
+| 2. Llena los campos de registro |  |
+| 4. Hace "Click" en el botón "ACTUALIZAR" | |
+| | 5. Validar que los campos no estén vacíos  |
+| | 6. Validar que los datos correspondan al tipo de dato solicitado |
+| | 7. Conectar con  la base de datos |
+| | 8. Actualizar los datos en la tabla de la base de datos   |
+| | 9. Mostrar la información de la base de datos en la tabla de la ventana   |
+
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. hace "Click" en uno de los productos de la tabla para poder seleccionarlo |  |
+| 2. Hace "Click" en el botón "ELIMINAR" | |
+| | 3. Conectar con  la base de datos |
+| | 4. Eliminar los datos en la tabla de la base de datos   |
+| | 5. Mostrar la información de la base de datos en la tabla de la ventana   |
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Digita el codigo del producto a buscar |  |
+| 4. Hace "Click" en el botón "BUSCAR" | |
+| | 5. Validar que los campos no estén vacíos  |
+| | 6. Validar que los datos correspondan al tipo de dato solicitado |
+| | 7. Conectar con  la base de datos |
+| | 8. Buscar el dato en la base de datos |
+| | 9. Mostar el dato en la tabla |
+
+| Actor | Sistema|
+| -----| ---- |
+| | 1. Conectar con la base de datos |
+| | 2. buscar los datos que coincidan con la palabra clave|
+| | 3. Mostrar la información de la base de datos en la tabla de la ventana |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 1. No se conecta a la base de datos | |
-|  | 1.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
-|  | 1.2 Volver a la ventana principal |
-| 2. Digito un nombre de usuario o una contraseña errónea  | |
-|  |2.1. Verificar los datos ingresados con la base de datos|
-|  |2.1. Mensaje en pantalla " Su nombre de usuario o contraseña son incorrectos  " |
-|  |2.2. Volver a la ventana principal |
+| 1.Algún campo está vacío  | |
+|  |  1.1. No guarda los datos registrados |
+|  |  1.2. Mensaje en pantalla "algún campo está vacío |
+|  |  1.2. Volver a la ventana principal|
+| 2. Se digita una letra en un campo numérico   | |
+|  | 2.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
+|  | 2.2. Volver a la ventana principal |
+| 3. No se conecta a la base de datos | |
+|  | 3.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
+|  | 3.2 Volver a la ventana principal |
+
+
+
