@@ -11,7 +11,7 @@
 | Precondiciones  | tener producto de la operación registrado en la base de datos |
 | Postcondiciones | N/A |
 | Mockup| ![image](https://user-images.githubusercontent.com/72029740/140009611-c800f72b-a6f6-4a30-98ab-056a4b27c13a.png) 
- |
+ ![image](https://user-images.githubusercontent.com/72029740/140009698-ac0d5f24-75af-47ca-975e-24e19e48b6ac.png) |
 
 ## Flujo
 
