@@ -20,22 +20,51 @@
 | -----| ---- |
 | 1. Llena los campos de texto requeridos |  |
 | 2. Hace "Click" en el botón AÑADIR| |
-| | 3. Validar que los campos no esten vacíos  |
+| | 3. Validar que los campos no estén vacíos  |
 | | 4. Validar que los datos correspondan al tipo de dato solicitado |
 | | 5. Conectar con  la base de datos  |
 | | 6. Registrar los datos en la tabla de la base de datos   |
-| 7. Hace "Click" en el botón Limpiar|  |
-| |  8. el sistema limpia los campos de registro|
-| |  9. Mensaje en pantalla " Se limpiaron los campos correctamente "|
+| | 7. Mostrar la información de la base de datos en la tabla de la ventana   |
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Llena los campos de registro |  |
-| 2. Hace "Click" en el botón actualizar | |
-| | 3. Validar que los datos no están vacíos  |
-| | 4. Validar que los datos correspondan al tipo de dato solicitado |
-| | 5. Conectar con la tabla y la base de datos  |
-| | 6. Registrar los datos en la tabla de la base de datos   |
+| 1. hace "Click" en uno de los productos de la tabla para poder seleccionarlo |  |
+| 2. Llena los campos de registro |  |
+| 4. Hace "Click" en el botón "ACTUALIZAR" | |
+| | 5. Validar que los campos no estén vacíos  |
+| | 6. Validar que los datos correspondan al tipo de dato solicitado |
+| | 7. Conectar con  la base de datos |
+| | 8. Actualizar los datos en la tabla de la base de datos   |
+| | 9. Mostrar la información de la base de datos en la tabla de la ventana   |
+
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. hace "Click" en uno de los productos de la tabla para poder seleccionarlo |  |
+| 2. Hace "Click" en el botón "ELIMINAR" | |
+| | 3. Conectar con  la base de datos |
+| | 4. Eliminar los datos en la tabla de la base de datos   |
+| | 5. Mostrar la información de la base de datos en la tabla de la ventana   |
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Digita el codigo del producto a buscar |  |
+| 4. Hace "Click" en el botón "CONSULTAR" | |
+| | 5. Validar que los campos no estén vacíos  |
+| | 6. Validar que los datos correspondan al tipo de dato solicitado |
+| | 7. Conectar con  la base de datos |
+| | 8. Buscar el dato en la base de datos |
+| | 9. Mostar el dato en la tabla |
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Digita el nombre del producto a buscar |  |
+| 4. Hace "Click" en el botón "CONSULTA GENERAL" | |
+| | 5. Validar que los campos no estén vacíos  |
+| | 6. Validar que los datos correspondan al tipo de dato solicitado |
+| | 7. Conectar con  la base de datos |
+| | 8. buscar los datos que coincidan con la palabra clave|
+| | 9. MMostrar los datos en la tabla |
 
 ## Excepciones
 
