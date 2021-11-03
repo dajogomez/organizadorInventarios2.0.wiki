@@ -49,7 +49,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Digita el codigo del producto a buscar |  |
-| 4. Hace "Click" en el botón "CONSULTAR" | |
+| 4. Hace "Click" en el botón "BUSCAR" | |
 | | 5. Validar que los campos no estén vacíos  |
 | | 6. Validar que los datos correspondan al tipo de dato solicitado |
 | | 7. Conectar con  la base de datos |
@@ -64,30 +64,18 @@
 
 ## Excepciones
 
-
 | Paso | Solución|
 | -----| ---- |
-| 3.Algún campo está vacío  | |
-|  |  3.1. No guarda los datos registrados |
-|  |  3.2. Mensaje en pantalla "algún campo está vacío |
-|  |  3.2. Volver a la ventana principal|
-| 4. Se digita una letra en un campo numérico   | |
-|  | 4.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
-|  | 4.2. Volver a la ventana principal |
-| 5. No se conecta a la base de datos | |
-|  | 5.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
-|  | 5.2 Volver a la ventana principal |
+| 1.Algún campo está vacío  | |
+|  |  1.1. No guarda los datos registrados |
+|  |  1.2. Mensaje en pantalla "algún campo está vacío |
+|  |  1.2. Volver a la ventana principal|
+| 2. Se digita una letra en un campo numérico   | |
+|  | 2.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
+|  | 2.2. Volver a la ventana principal |
+| 3. No se conecta a la base de datos | |
+|  | 3.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
+|  | 3.2 Volver a la ventana principal |
 
-| Paso | Solución|
-| -----| ---- |
-| 3. Todos los campos están vacíos  | |
-|  |  3.1. No guarda los datos registrados |
-|  |  3.2. Mensaje en pantalla "algún campo está vacío |
-|  |  3.2. Volver a la ventana principal|
-| 4. Se digita una letra en un campo numérico   | |
-|  | 4.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
-|  | 4.2. Volver a la ventana principal |
-| 5. No se conecta a la base de datos | |
-|  | 5.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
-|  | 5.2 Volver a la ventana principal |
+
 
