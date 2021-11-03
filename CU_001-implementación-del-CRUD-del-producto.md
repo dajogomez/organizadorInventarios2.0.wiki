@@ -64,6 +64,7 @@
 
 ## Excepciones
 
+
 | Paso | Solución|
 | -----| ---- |
 | 3.Algún campo está vacío  | |
@@ -89,3 +90,4 @@
 | 5. No se conecta a la base de datos | |
 |  | 5.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
 |  | 5.2 Volver a la ventana principal |
+
