@@ -4,15 +4,17 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre | Crear login de acceso por nivel del usuario  |
-| Descripción | Desarrollar un login  que se maneje con una jerarquía de 3 niveles: el usuario del nivel 1 tendrá todos los permisos de la aplicación, es decir podrá hacer la gestión de productos (ingresar, consultar, eliminar y actualizar), realizar el registro de entradas y salidas del Kardex y también realizar la gestión de este mismo, además podrá realizar la gestión de usuarios (ingresar, consultar, eliminar y actualizar), el usuario de nivel 2 solo podrá hacer la gestión de productos y realizar el registro de entradas y salidas del del Kardex y también realizar la gestión de este mismo por ultimo, el usuario de nivel 3 solo podrá visualizar los productos y registros del Kardex|
+| Nombre | CRUD de Usuarios  |
+| Descripción | Se debe de crear una ventana en donde el usuario de nivel 1 pueda por medio de un botón, ingresar usuarios con las siguientes características: código de usuario, contraseña y nivel, esta información se deberá de mostrar en una tabla con los mismos campos solicitados, En dicha tabla se podrá hacer una consulta individual por código de usuario, consulta general, actualizar un usuario y eliminar usuario, se deberá de implementar un botón para cada una de las acciones mencionadas.|
 | Datos entrada| nombre de usuario, contraseña, nivel de usuario |
 | Datos salida|  |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_004|
-| Precondiciones  | Registro en la base de datos de un usuario de cualquier nivel |
+| Precondiciones  | Registro en la base de datos de un usuario de nivel 1  |
 | Postcondiciones |  |
-| Mockup| ![image](https://user-images.githubusercontent.com/72029740/140015562-f7b25a39-8c95-4cf3-ac92-88ed44f637df.png) |
+| Mockup| 
+![image](https://user-images.githubusercontent.com/72029740/140018639-4e1d3b14-079a-4918-b289-4890ef17bd1d.png)
+ |
 
 ## Flujo
 
