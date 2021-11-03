@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ_001|
 | Precondiciones  | Tener la base de datos para almacenar los atos |
 | Postcondiciones | N/A |
-| Mockup| ![mockupRegistro](https://user-images.githubusercontent.com/72029740/118027808-f7f42080-b327-11eb-99c5-55c7e04bf011.PNG) |
+| Mockup| ![image](https://user-images.githubusercontent.com/79286658/140015448-57bfa476-5cca-442c-bdd6-6c3b92638338.png) |
 
 ## Flujo
 
