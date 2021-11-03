@@ -26,15 +26,19 @@
 | | 6. Toma el dato "nivel de usuario" de la base de datos|
 | | 7. Redirige al usuario a la ventana del inventario con sus respectivos permisos|
 
-
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 1. No se conecta a la base de datos | |
-|  | 1.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
-|  | 1.2 Volver a la ventana principal |
-| 2. Digito un nombre de usuario o una contraseña errónea  | |
-|  |2.1. Verificar los datos ingresados con la base de datos|
-|  |2.1. Mensaje en pantalla " Su nombre de usuario o contraseña son incorrectos  " |
-|  |2.2. Volver a la ventana principal |
+| 1.Algún campo está vacío  | |
+|  |  1.1. No guarda los datos registrados |
+|  |  1.2. Mensaje en pantalla "algún campo está vacío |
+|  |  1.2. Volver a la ventana principal|
+| 2. Se digita una letra en un campo numérico   | |
+|  | 2.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
+|  | 2.2. Volver a la ventana principal |
+| 3. No se conecta a la base de datos | |
+|  | 3.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
+|  | 3.2 Volver a la ventana principal |
+
+
