@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | Implementación del kardex |
-| Descripción | Se realiza la implementación del kardex en donde se muestra: el código del registro , fecha, nombre del producto, detalle, cantidad de entrada, valor de la entrada, cantidad de salida, valor de salida, cantidad total, valor por unidad , valor del inventario, hacer una consulta por el codigo del producto por código, consulta general de un registro y eliminar un registro   |
+| Descripción |Realizar la implementación del kardex en donde se muestra: el código del registro , fecha, nombre del producto, detalle, cantidad de entrada, valor de la entrada, cantidad de salida, valor de salida, cantidad total, valor por unidad , valor del inventario, hacer una consulta por el codigo del producto por código, consulta general de un registro y eliminar un registro   |
 | Datos entrada| Código del producto |
 | Datos salida| archivo txt |
 | Actor | Usuario |
