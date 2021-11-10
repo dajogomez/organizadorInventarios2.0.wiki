@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | CRUD de Usuarios  |
-| Descripción | Se debe de crear una ventana en donde el usuario de nivel 1 pueda por medio de un botón, ingresar usuarios con las siguientes características: código de usuario, contraseña y nivel, esta información se deberá de mostrar en una tabla con los mismos campos solicitados, En dicha tabla se podrá hacer una consulta individual por código de usuario, consulta general, actualizar un usuario y eliminar usuario, se deberá de implementar un botón para cada una de las acciones mencionadas.|
+| Descripción |Crear una ventana en donde el usuario de nivel 1 pueda por medio de un botón, ingresar usuarios con las siguientes características: código de usuario, contraseña y nivel, esta información se deberá de mostrar en una tabla con los mismos campos solicitados, En dicha tabla se podrá hacer una consulta individual por código de usuario, consulta general, actualizar un usuario y eliminar usuario, se deberá de implementar un botón para cada una de las acciones mencionadas.|
 | Datos entrada| nombre de usuario, contraseña, nivel de usuario |
 | Datos salida|  |
 | Actor | Usuario |
