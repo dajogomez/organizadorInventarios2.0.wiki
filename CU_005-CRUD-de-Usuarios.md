@@ -1,4 +1,3 @@
-### Crear login de acceso por nivel del usuario 
 ## Identificación
 
 | Campo| Información|
