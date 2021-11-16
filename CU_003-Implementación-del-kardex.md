@@ -6,7 +6,7 @@
 | Nombre | Implementación del kardex |
 | Descripción |Realizar la implementación del kardex en donde se muestra: el código del registro , fecha, nombre del producto, detalle, cantidad de entrada, valor de la entrada, cantidad de salida, valor de salida, cantidad total, valor por unidad , valor del inventario, hacer una consulta por el codigo del producto por código, consulta general de un registro y eliminar un registro   |
 | Datos entrada| Código del producto |
-| Datos salida| archivo txt |
+| Datos salida|  |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_003|
 | Precondiciones  | Tener un producto registrado en la base de datos y por lo menos un registro de entrada |
