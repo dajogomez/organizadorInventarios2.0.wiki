@@ -15,17 +15,6 @@
 
 ## Flujo
 
-| Actor | Sistema|
-| -----| ---- |
-| 1. Llena los campos de texto requeridos |  |
-| 2. Hace "Click" en el botón AÑADIR| |
-| | 3. Validar que los campos no estén vacíos  |
-| | 4. Validar que los datos correspondan al tipo de dato solicitado |
-| | 5. Conectar con  la base de datos  |
-| | 6. Registrar los datos en la tabla de la base de datos   |
-| | 7. Mostrar la información de la base de datos en la tabla de la ventana   |
-
-
 
 | Actor | Sistema|
 | -----| ---- |
