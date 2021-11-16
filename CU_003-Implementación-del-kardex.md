@@ -1,4 +1,3 @@
-### Generar un reporte 
 ## Identificación
 
 | Campo| Información|
